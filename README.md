@@ -1,14 +1,20 @@
 # Theme Pack Maker
 
-Theme Pack Maker is a Windows utility for creating and applying custom theme packs on **Windows 10 and Windows 11**.
+**Theme Pack Maker** is a Windows utility for creating and applying custom theme packs on **Windows 10 and Windows 11**.
 
-> **Current status:** The project repository is published with its documentation. The downloadable ZIP package will be added in a later update.
+Personalize your Windows desktop and manage supported theme packs through a simple workflow.
 
 ## Features
 
 - Create and manage Windows theme packs.
-- Change supported Windows themes with a simple workflow.
+- Apply supported Windows themes with a simple workflow.
 - Designed for Windows 10 and Windows 11.
+
+## Download
+
+The ZIP package is available in this repository. Open the repository's **Code** tab and select the ZIP archive to download it.
+
+For product information and the latest details, visit the [official Theme Pack Maker page](https://themespacks.com/theme-pack-maker/).
 
 ## Requirements
 
@@ -29,13 +35,9 @@ Applying third-party Windows visual styles can involve modifying protected Windo
 
 | Item | Details |
 |---|---|
-| Version | 1.0 |
 | Supported OS | Windows 10, Windows 11 |
-| Original package size | 22.1 MB |
 | Official project page | https://themespacks.com/theme-pack-maker/ |
 | Publisher | Skinpacks |
-
-The ZIP distribution will be added to this repository when it is ready.
 
 ## Related tools and resources
 
