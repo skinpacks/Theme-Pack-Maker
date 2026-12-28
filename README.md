@@ -37,7 +37,6 @@ Applying third-party Windows visual styles can involve modifying protected Windo
 |---|---|
 | Supported OS | Windows 10, Windows 11 |
 | Official project page | https://themespacks.com/theme-pack-maker/ |
-| Publisher | Skinpacks |
 
 ## Related tools and resources
 
