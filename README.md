@@ -41,7 +41,7 @@ The ZIP distribution will be added to this repository when it is ready.
 
 The original project page references these tools in its theme creation workflow:
 
-- [msstyleEditor](https://github.com/namazso/SecureUxTheme)
+- [msstyleEditor](https://github.com/nptr/msstyleEditor)
 - [Windows Style Builder](https://vistastylebuilder.com/)
 - [UXTheme Patcher](https://uxthemepatcher.com/)
 
